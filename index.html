@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>쌀먹 라이트 허브 | Responsive Pastel</title>
+    <meta name="description" content="쌀먹이 궁금한 사람을 위한 반응형 파스텔 허브. 뜻, 사용법, 검색 링크를 한자리에서 안내합니다.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Pretendard:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="app-shell">
+        <header class="site-header">
+            <div class="brand">
+                <div class="brand-icon" aria-hidden="true">🌾</div>
+                <div>
+                    <p class="eyebrow">Rice-friendly Lab</p>
+                    <strong>쌀먹 라이트 허브</strong>
+                </div>
+            </div>
+            <nav>
+                <a href="#meaning">쌀먹이 뭐예요?</a>
+                <a href="#search">검색 가이드</a>
+                <a href="#responsive">반응형 미리보기</a>
+            </nav>
+            <button class="theme-toggle" data-action="toggle-theme" type="button">차분 모드</button>
+        </header>
+
+        <main>
+            <section class="hero" id="top">
+                <div class="hero-copy">
+                    <p class="eyebrow">PC · 모바일 모두 자연스럽게</p>
+                    <h1>“쌀먹”이 낯설다면<br>바로 검색부터 도와드릴게요</h1>
+                    <p>쌀먹은 <strong>“쌀 한 톨까지 꼼꼼하게 챙겨 먹는다”</strong>라는 센스 있는 표현에서 출발해, 요즘은 가볍게 수익을 만들거나 군대 문화 밈으로도 쓰여요. 먼저 검색으로 분위기를 확인하고, 그 톤을 웹에 녹여보세요.</p>
+                    <ul class="hero-points">
+                        <li>💜 연보라 파스텔 · 글래스 카드</li>
+                        <li>🖥️ 데스크톱 3단 · 모바일 1열 자동 재배치</li>
+                        <li>🔎 네이버·구글·유튜브 검색 단축</li>
+                    </ul>
+                    <div class="hero-actions">
+                        <a class="cta primary" href="#search">쌀먹 검색 도우미</a>
+                        <a class="cta secondary" href="#meaning">쌀먹 미니 위키</a>
+                    </div>
+                </div>
+                <div class="hero-visual" aria-hidden="true">
+                    <div class="device device-desktop">
+                        <header>PC 레이아웃</header>
+                        <div class="device-body">
+                            <span>히어로 + 3열 카드 + FAQ</span>
+                        </div>
+                    </div>
+                    <div class="device device-mobile">
+                        <header>모바일</header>
+                        <div class="device-body">
+                            <span>카드들이 세로로 정렬</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="meaning" id="meaning">
+                <div class="section-heading">
+                    <p class="eyebrow">쌀먹 미니 위키</p>
+                    <h2>쌀먹? <span>검색하면 더 재미있는 이야기</span></h2>
+                    <p>간단 정의와 활용 예시를 먼저 훑어보고, 모르는 부분은 바로 검색 버튼을 눌러 더 깊게 살펴보세요.</p>
+                </div>
+                <div class="meaning-grid">
+                    <article>
+                        <h3>어원</h3>
+                        <p>“쌀을 먹다”에서 온 말로, 한 톨까지 챙겨 먹는다는 이미지가 “작게라도 꾸준히 벌기”로 확장되었습니다.</p>
+                        <p>군대에서는 짬밥(쌀밥)과 연결되어 장병을 친근하게 부르는 밈으로도 쓰여요.</p>
+                    </article>
+                    <article>
+                        <h3>요즘 쓰임</h3>
+                        <ul>
+                            <li>라이트한 사이드 프로젝트 이름</li>
+                            <li>가벼운 수익 공유 챗방 닉네임</li>
+                            <li>군대 썰/커뮤니티 밈</li>
+                        </ul>
+                    </article>
+                    <article>
+                        <h3>톤 정리</h3>
+                        <p>현실적인 목표, 소소한 기쁨, 밈을 즐길 줄 아는 태도. 페이지 디자인도 이 톤에 맞춰 파스텔과 둥근 카드로 구성했습니다.</p>
+                    </article>
+                </div>
+            </section>
+
+            <section class="search-guide" id="search">
+                <div class="section-heading">
+                    <p class="eyebrow">Search Helper</p>
+                    <h2>바로 검색해서 맥락 확인하기</h2>
+                    <p>아래 칩을 눌러 자주 찾는 키워드를 선택하고, 원하는 검색 엔진으로 열어보세요.</p>
+                </div>
+                <div class="search-tools">
+                    <form class="search-form" data-js="search-form">
+                        <label for="search-input">검색어</label>
+                        <input id="search-input" data-js="search-input" type="text" value="쌀먹 뜻" autocomplete="off">
+                        <div class="form-row">
+                            <label class="sr-only" for="search-engine">엔진</label>
+                            <select id="search-engine" data-js="search-engine">
+                                <option value="google">Google</option>
+                                <option value="naver">Naver</option>
+                                <option value="youtube">YouTube</option>
+                            </select>
+                            <button class="cta primary" type="submit">새 탭에서 검색</button>
+                        </div>
+                    </form>
+                    <div class="search-tags" data-js="search-tags" role="list"></div>
+                </div>
+                <p class="helper-text">※ PC에서는 키워드 칩이 한 줄에 6개까지, 모바일에서는 2열로 자동 줄 바꿈됩니다.</p>
+            </section>
+
+            <section class="link-grid" id="links">
+                <article>
+                    <h3>PC 툴킷</h3>
+                    <p>Figma 초안, 타이포 시스템, 소개 영상 썸네일 템플릿을 포함한 ZIP 패키지.</p>
+                    <a class="cta secondary" href="https://example.com/toolkit" target="_blank" rel="noreferrer">다운로드</a>
+                </article>
+                <article>
+                    <h3>모바일 빠른 실행</h3>
+                    <p>카카오 공유/네이버 폼/앱 다운로드 링크를 하나의 스마트 버튼 그룹으로 제공합니다.</p>
+                    <a class="cta secondary" href="https://example.com/mobile" target="_blank" rel="noreferrer">모바일 플로우</a>
+                </article>
+                <article>
+                    <h3>콘텐츠 킷</h3>
+                    <p>“쌀먹이 뭐예요?”라는 질문에 바로 답할 수 있는 FAQ 카드, SNS 캡션 샘플, 체크리스트.</p>
+                    <a class="cta secondary" href="https://example.com/content" target="_blank" rel="noreferrer">킷 살펴보기</a>
+                </article>
+            </section>
+
+            <section class="responsive-preview" id="responsive">
+                <div class="section-heading">
+                    <p class="eyebrow">Responsive Preview</p>
+                    <h2>한 번 만들면, 화면마다 자연스러운 모습</h2>
+                    <p>그리드가 1200px 이상에서는 3열, 768px에서는 2열, 그 아래에서는 1열로 자동 전환됩니다.</p>
+                </div>
+                <div class="preview-grid">
+                    <figure>
+                        <figcaption>Desktop</figcaption>
+                        <div class="preview-frame wide">
+                            <div class="preview-bar"></div>
+                            <div class="preview-cards">
+                                <span></span><span></span><span></span>
+                            </div>
+                        </div>
+                    </figure>
+                    <figure>
+                        <figcaption>Tablet</figcaption>
+                        <div class="preview-frame tablet">
+                            <div class="preview-cards">
+                                <span></span><span></span>
+                            </div>
+                        </div>
+                    </figure>
+                    <figure>
+                        <figcaption>Mobile</figcaption>
+                        <div class="preview-frame mobile">
+                            <div class="preview-cards">
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                            </div>
+                        </div>
+                    </figure>
+                </div>
+            </section>
+        </main>
+
+        <footer>
+            <p>© 2025 쌀먹 스튜디오 · “쌀먹”을 제대로 설명하고 싶은 모든 사람을 위한 허브</p>
+        </footer>
+    </div>
+
+    <div id="toast" role="status" aria-live="polite" hidden>복사되었습니다!</div>
+
+    <script src="script.js"></script>
+</body>
+</html>
